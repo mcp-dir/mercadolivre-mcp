@@ -4,6 +4,11 @@ Segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e [SemVer](htt
 
 ## [Unreleased]
 
+## [0.2.0] — 2026-12-17
+
+### Alterado
+- Conexão oficial em 1 clique: autorize a sua conta de vendedor na tela do Mercado Livre, sem criar aplicativo no DevCenter. Quem já usa um aplicativo próprio pode continuar com ele.
+
 ## [0.1.0] — 2026-06-10
 
 ### Adicionado

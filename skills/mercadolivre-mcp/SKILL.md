@@ -1,13 +1,13 @@
 ---
 name: mercadolivre-mcp
-description: Skill da REST API do Mercado Livre Vendedor na MCP.AI: 14 endpoints em /api/mercadolivre. Mercado Livre (o maior marketplace da América Latina) via API oficial, perfil e reputação do vendedor, anúncios, pedidos, perguntas, envios (Mercado Envios), categorias e visitas, por OAuth 2.0. Somente leitura. Você cria o aplicativo no DevCenter do Mercado Livre e autoriza com OAuth. Autentique com workspace API key (sk_live) gerada em app.mcp.ai/settings/api-keys. Use quando o usuário pedir algo coberto pelos endpoints.
+description: Skill da REST API do Mercado Livre Vendedor na MCP.AI: 14 endpoints em /api/mercadolivre. Mercado Livre (o maior marketplace da América Latina) pela API oficial, com conexão oficial em 1 clique: perfil e reputação do vendedor, anúncios, pedidos, perguntas, envios (Mercado Envios), categorias e visitas. Somente leitura. É só autorizar a sua conta de vendedor na tela do Mercado Livre, sem criar aplicativo. Autentique com workspace API key (sk_live) gerada em app.mcp.ai/settings/api-keys. Use quando o usuário pedir algo coberto pelos endpoints.
 ---
 
 # Mercado Livre Vendedor — REST API skill
 
 Você tem acesso à **Mercado Livre Vendedor** REST API na MCP.AI.
 
-> Mercado Livre (o maior marketplace da América Latina) via API oficial, perfil e reputação do vendedor, anúncios, pedidos, perguntas, envios (Mercado Envios), categorias e visitas, por OAuth 2.0. Somente leitura. Você cria o aplicativo no DevCenter do Mercado Livre e autoriza com OAuth.
+> Mercado Livre (o maior marketplace da América Latina) pela API oficial, com conexão oficial em 1 clique: perfil e reputação do vendedor, anúncios, pedidos, perguntas, envios (Mercado Envios), categorias e visitas. Somente leitura. É só autorizar a sua conta de vendedor na tela do Mercado Livre, sem criar aplicativo.
 
 ## Base URL
 

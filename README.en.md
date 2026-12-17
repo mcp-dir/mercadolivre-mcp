@@ -2,11 +2,12 @@
 
 ### Mercado Livre Vendedor for Claude, ChatGPT and AI agents
 
-Mercado Livre (Latin America's largest marketplace) via the official API, seller profile and reputation, listings, orders, questions, shipping (Mercado Envios), categories and visits, over OAuth 2.0. Read-only. You create the app in the Mercado Livre DevCenter and authorize via OAuth.
+Mercado Livre (Latin America's largest marketplace) via the official API, with an **official one-click connection**: seller profile and reputation, listings, orders, questions, shipping (Mercado Envios), categories and visits. Read-only. Just authorize your seller account on Mercado Livre's page, with no app to create.
 
 - 📊 **14 tools**
 - 🔒 **Read-only**
 - 💬 **Works with any MCP client**: Claude Desktop, Cursor, VS Code, Cline, Continue
+- ⚡ **Official one-click connection**: authorize on Mercado Livre's page, no DevCenter app
 - 🔑 **Magic-link login (no password)**
 
 [Portuguese version](README.md) · [Full docs (PT-BR)](docs/)
